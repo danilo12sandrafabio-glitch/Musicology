@@ -14,3 +14,22 @@ header{
   justify-content: space-between; 
   align-items: center;     
 }
+.hero{
+  background-image: url(../assets/images/background.png);
+  background-size: cover;
+  background-position: center;
+  height: 800px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+}
+.hero-content{
+  max-width: 500px
+}
+a{
+  background-color: #ff6309;
+}
+h1{
+  color: #ffffff;
+}
