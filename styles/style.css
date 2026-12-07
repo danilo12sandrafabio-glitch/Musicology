@@ -22,14 +22,80 @@ header{
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding: 20px;
+  padding: 0 0 80px 150px;
 }
 .hero-content{
-  max-width: 500px
-}
-a{
-  background-color: #ff6309;
+  max-width: 850px
 }
 h1{
   color: #ffffff;
+  font-size: 120px;
+
 }
+p{
+  color: #ffffff;
+  font-family: "Oswald", sans-serif;
+  font-size: 40px;
+  margin: 0 0 30px 0;
+  line-height: 1.2;  /* espacio entre cada linea de texto*/
+  max-width: 850px;
+}
+a{
+  font-size: 30px;
+  background-color: #ff6309;
+  text-decoration: none;
+  color: #ffffff;
+  display: inline-block;
+  padding: 20px 40px 20px 40px;
+}
+
+/*seccion dance tour*/
+
+.dance-tour{
+  background-color: #ff6309;
+  padding: 60px 0 20px 0;
+  color: #ffffff;
+}
+h2{
+  color: #ffffff;
+  font-family: "Oswald", sans-serif;
+  text-align: center;
+  font-size: 70px;
+  padding: 0 0 20px 0;
+}
+.dance-tour p{
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 0 0 50px 0;
+}
+.card-info{
+  background-color:#303030;
+  padding: 0 ;
+  text-align: center;
+}
+.card-info p{
+  font-size: 35px;
+}
+.card-info h3{
+  font-size: 40px;
+  padding: 30px 0 10px 0;
+
+}
+.cards-container{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 10px;
+}
+.tour-card{
+  width: 510px;
+  padding: 0 40px 70px 0;
+
+}
+.tour-card img{
+  width: 100%;
+  display: block;
+}
+
+/*seccion pricing*/
