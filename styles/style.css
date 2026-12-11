@@ -27,12 +27,12 @@ header{
 .hero-content{
   max-width: 850px
 }
-h1{
+.hero-content h1{
   color: #ffffff;
   font-size: 120px;
 
 }
-p{
+.hero-content p{
   color: #ffffff;
   font-family: "Oswald", sans-serif;
   font-size: 40px;
@@ -40,13 +40,18 @@ p{
   line-height: 1.2;  /* espacio entre cada linea de texto*/
   max-width: 850px;
 }
-a{
+.hero-content a{
   font-size: 30px;
   background-color: #ff6309;
   text-decoration: none;
   color: #ffffff;
   display: inline-block;
   padding: 20px 40px 20px 40px;
+  cursor: pointer;
+}
+.hero-content a:hover {
+  background-color: #646464;
+  opacity: 0.85;
 }
 
 /*seccion dance tour*/
@@ -56,9 +61,10 @@ a{
   padding: 60px 0 20px 0;
   color: #ffffff;
 }
-h2{
+.dance-tour h2{
   color: #ffffff;
   font-family: "Oswald", sans-serif;
+  text-transform: uppercase;
   text-align: center;
   font-size: 70px;
   padding: 0 0 20px 0;
@@ -68,6 +74,7 @@ h2{
   margin: 0 auto;
   text-align: center;
   padding: 0 0 50px 0;
+  font-size: 28px;
 }
 .card-info{
   background-color:#303030;
@@ -75,11 +82,14 @@ h2{
   text-align: center;
 }
 .card-info p{
-  font-size: 35px;
+  font-size: 30px;
+  line-height: 1.5;
 }
 .card-info h3{
   font-size: 40px;
   padding: 30px 0 10px 0;
+  font-family: "Oswald", sans-serif;
+  text-transform: uppercase;
 
 }
 .cards-container{
@@ -105,16 +115,26 @@ h2{
   padding: 60px 0 20px 0;
   color: #ffffff;
 }
+.pricing h2{
+  color: #ffffff;
+  font-family: "Oswald", sans-serif;
+  text-transform: uppercase;
+  text-align: center;
+  font-size: 70px;
+  padding: 0 0 20px 0;
+}
 .pricing P{
   margin: 0 auto;
   padding: 0 0 50px  0;
   text-align: center;
+  font-size: 30px;
 }
 .container{
   display: flex;
   justify-content: center;
-  gap: 30px;
+  gap: 70px;
   margin-top: 10px;
+  padding: 0 20px 70px 0;
 }
 .pricing-card{
   display: flex;
@@ -127,9 +147,13 @@ h2{
 }
 .pricing-card h3{
   font-size: 40px;
+  font-family: "Oswald", sans-serif;
+  text-transform: uppercase;
 }
 .pricing-card p{
   padding: 0 0 20px  0;
+  font-size: 30px;
+  line-height: 1.5;
 }
 .pricing-card button{
   width: 100%;
@@ -139,4 +163,21 @@ h2{
   background-color: #303030;
   color: #ffffff;
   font-size: 20px;
+  cursor: pointer;
 }
+.pricing-card button:hover {
+  background-color: #646464;
+  opacity: 0.85;
+}
+
+/*seccion pricing*/
+
+.final{
+  background-color: #ff6309;
+  text-align: center;
+  padding: 0 0 0 80px;
+  color: #ffffff;
+ }
+ .final p{
+  padding: 30px 0 30px 0;
+ }
